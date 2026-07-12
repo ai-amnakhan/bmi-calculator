@@ -1,0 +1,10 @@
+# robots.txt — tells search engine crawlers what they may crawl.
+# "Allow: /" on everything + a pointer to the sitemap.
+#
+# ⚠️ Replace www.yourdomain.com with your real domain (must be an
+#    absolute URL — relative sitemap paths are not allowed here).
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.yourdomain.com/sitemap.xml

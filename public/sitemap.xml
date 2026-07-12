@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap.xml — a machine-readable list of every page you want indexed.
+  This site has one page. Add another <url> block per page if you grow.
+
+  ⚠️ Replace www.yourdomain.com with your real domain.
+  After deploying, submit this file in Google Search Console
+  (Indexing → Sitemaps) to speed up discovery.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.yourdomain.com/</loc>
+    <lastmod>2026-07-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
